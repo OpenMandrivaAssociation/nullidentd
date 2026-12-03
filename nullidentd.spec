@@ -1,6 +1,6 @@
 %define	name	nullidentd
 %define	version	1.0
-%define release 10
+%define release 11
 
 Summary:	Minimal identd server implementing the auth protocol (RFC 1413)
 Name:		%{name}
@@ -12,7 +12,7 @@ Source0:	http://www.tildeslash.org/nullidentd/%{name}-%{version}.tar.bz2
 Source1:	%{name}.xinetd.bz2
 Patch0:		%{name}-makefile.patch.bz2
 Patch1:		nullidentd-1.0-gcc4-fixes.patch.bz2
-URL:		https://www.tildeslash.org/nullidentd.html
+URL:		https://web.archive.org/web/20171106204617/http://www.tildeslash.org/nullidentd.html
 Provides:	identd
 BuildRoot:	%{_tmppath}/%{name}-%{version}-%{release}-buildroot
 Requires(pre,postun):	rpm-helper

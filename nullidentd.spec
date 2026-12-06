@@ -5,7 +5,7 @@
 Summary:	Minimal identd server implementing the auth protocol (RFC 1413)
 Name:		%{name}
 Version:	%{version}
-Release:	%mkrel %{release}
+Release:	%{release}
 License:	GPL
 Group:		System/Servers
 Source0:	http://www.tildeslash.org/nullidentd/%{name}-%{version}.tar.bz2

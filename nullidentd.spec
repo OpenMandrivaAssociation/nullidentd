@@ -31,8 +31,8 @@ function.  It returns a fake response for any request.
 
 %prep
 %setup -q
-%patch0 -p0
-%patch1 -p1 -b .gcc4
+%patch 0 -p0
+%patch 1 -p1 -b .gcc4
 
 %build
 %make CFLAGS="$RPM_OPT_FLAGS"
